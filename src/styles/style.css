@@ -1,0 +1,380 @@
+@import url(global.css);
+body{
+    background-color: var(--color-branco);
+
+}
+header{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    background-color: var(--color-solzin);
+    border-bottom: 4px solid var(--color-chiclete);
+}
+
+
+header img{
+    display: flex;
+    width: 172;
+    height: 95;
+}
+.navigation{
+    display: flex;
+    gap: 67px;
+    font-family: var(--font-body);
+    font-size: var(--font-size-body);
+}
+.navigation a{
+    gap: 67px;
+    text-decoration: none;
+    color: var(--color-chiclete);
+    font-weight: 700;
+    position: relative;
+}
+
+input[type="search"] {
+    display: flex;
+    width: 252px;
+    padding: 12px;
+    border-radius: 29px;
+    background-color: var(--color-chiclete);
+    border: none;
+    
+
+}
+input[placeholder="pesquisa..."]::placeholder {
+    color: var(--color-branco);
+}
+input[placeholder="pesquisa..."]{
+    color: var(--color-branco);
+}
+
+main{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 66px;
+    padding: 30px;
+    background-color: var(--color-chiclete);
+
+}
+h1{
+    font-family: var(--font-title);
+    font-size: var(--font-size-h1);
+    color: var(--color-solzin);
+}
+.combo{
+    width: 545px;
+    height: 524px;
+} 
+.inicio{
+    display: flex;
+    gap: 28px;
+}
+.textos{
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    
+
+}
+.tigre{
+    width: 310px;
+    height: 310px;
+}
+main button{
+    display: flex;
+    font-size: var(--font-size-body);
+    font-family: var(--font-body);
+    padding: 10px 78px;
+    color: var(--color-chiclete);
+    background-color: var(--color-solzin);
+    border-radius: 20px;
+    justify-content: center;  
+    margin-top: 16px;  
+}
+.outros{
+    display: flex;
+    justify-content: flex-end;
+    align-items: flex-end;
+}
+main p{
+    font-family: var(--font-body);
+    font-size: var(--font-size-body);
+    color: var(--color-branco);
+    width: 291px;
+}
+
+.title-destaques h2{
+    font-family: var(--font-title);
+    font-size: var(--font-size-h2);
+    background-color: var(--color-chiclete);
+    padding: 13px 433px 13px 40px;
+    margin-top: 103px;
+    border-radius: 40px;
+    margin-left: 25px;
+    margin-right: 45px;
+    color: var(--color-solzin);
+}
+
+.destaques img{
+    width: 357px;
+    height: 275px;
+}
+
+.title-destaques img {
+    position: absolute;
+    right: 50px;
+    top: 810px;
+    width: 195px;
+    height: 203px;
+}
+
+.card-container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 32px;
+    
+}
+
+.card{
+    display: flex;
+    flex-direction: column;
+    padding: 21px 17px 50px 17px;
+    background-color: var(--color-lilas);
+    border-radius: 20px;
+    margin-top: 56px;
+}
+.card img{
+    width: 356px;
+    height: 275px;
+}
+.card h3{
+    font-family: var(--font-title);
+    font-size: var(--font-size-h4);
+    color: var(--color-darkchocolate);
+}
+
+
+.monte{
+    display: flex;
+    justify-content: center;
+    background-color: var(--color-solzin);
+    margin-top: 114px;
+  padding: 43px;
+}
+.text-crie h2{
+    font-family: var(--font-title);
+    font-size: var(--font-size-h2);
+    color: var(--color-solzin);
+    width: 546px;
+}
+.text-crie p{
+    font-family: var(--font-body);
+    font-size: var(--font-size-body);
+    color: var(--color-branco);
+    width: 496px;
+}
+.cardapio button{
+    color: var(--color-chiclete);
+    font-family: var(--font-title);
+    font-size: var(--font-size-h6);
+    padding: 10px 230px;
+    border-radius: 10px;
+    background-color: var(--color-lagoa);
+    color: var(--color-chiclete);
+    margin-top: 120px;
+}
+.text-crie{
+    display: flex;
+    flex-direction: column;
+    gap: 11px;
+    background-color: var(--color-chiclete); 
+    padding: 32px 34px;
+    border-radius: 10px;
+    margin-top: 50px;
+}
+.crie img{
+    width: 321px;
+    height: 580;
+}
+.cardapio{
+    display: flex;
+    margin-top: 90px;
+}
+.sobre{
+    background-color: var(--color-lilas);
+    margin-top: 134px;
+    display: flex;
+    gap: 224px;
+    justify-content: center;
+    padding: 43px;
+}
+.sobre h2{
+    font-family: var(--font-title);
+    font-size: var(--font-size-h2);
+    color: var(--color-branco);
+    width: 463px;
+}
+.text-sobre{
+    display: flex;
+    flex-direction: column;
+    gap: 31px;
+    justify-content: center;
+    padding: 32px 65px;
+}
+.text-sobre p{
+    font-family: var(--font-body);
+    font-size: var(--font-size-body);
+    color: var(--color-darkchocolate);
+    width: 450px;
+}
+
+.text-sobre button{
+    color: var(--color-branco);
+    font-family: var(--font-body);
+    font-size: var(--font-body);
+    padding: 10px 132px;
+    border-radius: 27px;
+    background-color: var(--color-chiclete);
+    margin-top: 31px;
+}
+.sobre img{
+    display: flex;
+    width: 445px;
+    height: 426px;
+}
+
+footer{
+    display: flex;
+    background-color: var(--color-chiclete);
+    margin-top: 193px;
+    gap: 80px;
+    justify-content: space-between;
+    align-items: center;
+}
+.logo-footer{
+    width: 295px;
+    height: 190px;
+}
+
+footer h4{
+    font-family: var(--font-title);
+    font-size: var(--font-size-h4);
+    color: var(--color-solzin);
+}
+.navigation-footer, .contato{
+    display: flex;
+    font-family: var(--font-body);
+    font-style: var(--font-size-body);
+    color: var(--color-branco);
+    flex-direction: column;
+    gap: 13px;
+}
+
+.navigation-footer ul, .contato ul{
+    display: flex;
+    flex-direction: column;
+    gap: 13px;
+}
+.rua{
+    width: 203px;
+}
+ul {
+    list-style: none;
+    gap: 13px;
+}
+a{
+    text-decoration: none;
+    font-family: var(--font-body);
+    font-style: var(--font-size-body);
+    color: var(--color-branco);
+
+}
+.icons img{
+    display: flex;
+    background-color: var(--color-solzin);
+    padding: 3px;
+    border-radius: 213px;
+    width: 41px;
+    height: 41px;
+
+
+}
+.icons{
+    display: flex;
+    gap: 12px;
+    position: relative;
+    left: 50px;
+    top: 1px;
+}
+.imagens{
+    display: flex;
+    flex-direction: column;
+}
+
+button {
+    transition: 0.3s ease;
+}
+
+button:hover {
+    transform: scale(1.05);
+    cursor: pointer;
+}
+.navigation a::after {
+    content: "";
+    position: absolute;
+    width: 0;
+    height: 3px;
+    background-color: var(--color-chiclete);
+    bottom: -5px;
+    left: 0;
+    transition: width 0.3s ease;
+}
+
+.navigation a:hover::after {
+    width: 100%;
+}
+
+.contato li{
+    display: flex;
+    align-items: flex-start;
+    gap: 5px;
+}
+
+.card{
+    transition: 0.3s ease;
+}
+
+
+.card:hover {
+    transform: scale(1.05);
+    cursor: pointer;
+}
+.tigre3{
+    transition: 0.3s ease;
+}
+
+
+.tigre3:hover {
+    transform: scale(1.05);
+    cursor: pointer;
+}
+
+.tigre3{
+    width: 307px;
+    height: 307px;
+
+}
+.card h2{
+    font-family: var(--font-title);
+    font-size: var(--font-size-h2);
+    color: var(--color-solzin);
+}
+h2 span{
+    font-family: var(--font-body);
+    font-style: 2px;
+    color: var(--color-darkchocolate);
+    font-size: var(--font-size-h5);
+}
+
